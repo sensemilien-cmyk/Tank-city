@@ -1,0 +1,12 @@
+{
+  "name": "tank-city-remix",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Original 8-bit tank campaign, 1\u20134 players, free-for-all and team battles",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
